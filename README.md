@@ -1,5 +1,4 @@
-# SNCFT Web Dashboard (Flutter, no Firebase) — Fixed
-
+# SNCFT Web Dashboard 
 ## RUN
 flutter pub get
 flutter run -d chrome
